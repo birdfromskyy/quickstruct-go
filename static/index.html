@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>JSON to Go Struct Generator</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<div class="container">
+			<h1>JSON → Go Struct Generator</h1>
+			<p>Вставьте ваш JSON в поле ниже и нажмите "Сгенерировать".</p>
+
+			<div class="editor-container">
+				<div class="editor">
+					<label for="json-input">JSON Input</label>
+					<textarea
+						id="json-input"
+						placeholder='{
+  "name": "John Doe",
+  "age": 30,
+  "is_developer": true
+}'
+					></textarea>
+				</div>
+				<div class="editor">
+					<label for="go-output">Go Struct Output</label>
+					<textarea
+						id="go-output"
+						readonly
+						placeholder="type MyStruct struct { ... }"
+					></textarea>
+				</div>
+			</div>
+
+			<button id="generate-btn">Сгенерировать</button>
+
+			<div id="error-message" class="error"></div>
+		</div>
+
+		<script src="script.js"></script>
+	</body>
+</html>
